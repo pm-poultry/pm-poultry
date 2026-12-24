@@ -1,17 +1,29 @@
-node:internal/modules/cjs/loader:1433
-  throw err;
-  ^
+NECC row: [
+  'Namakkal', '540', '540', '540',
+  '550',      '555', '555', '555',
+  '535',      '535', '535', '535',
+  '545',      '550', '560', '570',
+  '575',      '585', '595', '605',
+  '615',      '625', '630', '630',
+  '630',      '-',   '-',   '-',
+  '-',        '-',   '-',   '-',
+  '570.42'
+]
+NEPA page: OFFICIAL DAILY RATE BULLETIN — FOR NEPA MEMBERS
+NAMAKKAL ZONE EGG PRODUCERS ASSOCIATION
+NEPA  ·  NAMAKKAL, TAMIL NADU
+TODAY'S EGG RATE
+Date	23.12.2026 (WEDNESDAY)
+Egg rate :	₹ 6.00 PER EGG
+(THIS RATE IS FOR NEPA MEMBERS ONLY)
+ASSOCIATION
+NEPA
+REGION
+Namakkal Zone
+RATE UPDATED
+23.12.2026 (WEDNESDAY)
+About the Namakkal Egg Rate
 
-Error: Cannot find module '/home/runner/work/pm-poultry/pm-poultry/scripts/fetch.mjs'
-    at Function._resolveFilename (node:internal/modules/cjs/loader:1430:15)
-    at defaultResolveImpl (node:internal/modules/cjs/loader:1040:19)
-    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1045:22)
-    at Function._load (node:internal/modules/cjs/loader:1216:25)
-    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
-    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
-    at node:internal/main/run_main_module:36:49 {
-  code: 'MODULE_NOT_FOUND',
-  requireStack: []
-}
+The Namakkal Zone Egg Producers Association (NEPA) publishes the official daily egg rate for the Namakkal region of Tamil Nadu, one of India's largest egg production hubs. This rate is used as a reference by farmers, traders, and wholesalers across the region and is updated every day. Bookmark this page to check today's egg rate at a glance.
 
-Node.js v22.24.0
+© NEPA — NAMAKKAL ZONE EGG PRODUCERS ASSOCIATION
