@@ -5,14 +5,15 @@ export function parse(xml,now){
   for(const [,it] of xml.matchAll(/<item>([\s\S]*?)<\/item>/g)){
     const tag=n=>clean(it.match(new RegExp("<"+n+"[^>]*>([\\s\\S]*?)</"+n+">"))?.[1]);
     const source=tag("source"), title=tag("title").replace(" - "+source,""), link=tag("link"), t=Date.parse(tag("pubDate"));
-    if(!title||!link.startsWith("https://")||!(now-t<14*864e5)||seen.has(title))continue;
+    if(!title||!link.startsWith("https://")||!(now-t<30*864e5)||seen.has(title))continue;
     seen.add(title);out.push({title,link,source,date:new Date(t+5.5*36e5).toISOString().slice(0,10)});
   }
   return out.sort((a,b)=>b.date.localeCompare(a.date)).slice(0,12);
 }
 if(!process.env.TEST){
   let old={};try{old=JSON.parse(fs.readFileSync("news.json"))}catch(e){}
-  const feeds={en:["Namakkal egg OR poultry OR \"egg export\" India","en-IN","IN:en"],ta:["முட்டை விலை OR கோழிப்பண்ணை OR நாமக்கல் முட்டை","ta","IN:ta"]};
+  const feeds={en:["poultry India OR egg price India OR egg export India","en-IN","IN:en"],ta:["முட்டை விலை OR கோழிப்பண்ணை OR நாமக்கல் முட்டை","ta","IN:ta"],
+  facts_en:["egg nutrition OR egg health benefits OR poultry farming tips","en-IN","IN:en"],facts_ta:["முட்டை நன்மைகள் OR முட்டை சத்து OR கோழி வளர்ப்பு","ta","IN:ta"]};
   for(const [k,[q,hl,ceid]] of Object.entries(feeds)){
     try{
       const r=await fetch(`https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=${hl}&gl=IN&ceid=${ceid}`);
