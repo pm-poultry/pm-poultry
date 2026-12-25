@@ -1,7 +1,7 @@
 name: Daily egg rates
 on:
   schedule:
-    - cron: "30 10 * * *"
+    - cron: "30 10,12,14 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,9 +13,11 @@ jobs:
       - uses: actions/setup-node@v4
         with: {node-version: 22}
       - run: npm install --no-save playwright@1 && npx playwright install --with-deps chromium
-      - run: cp "$(find scripts -type f | head -1)" fetch.mjs && node fetch.mjs > log.txt 2>&1
+      - run: |
+          cp "$(find scripts -type f | head -1)" fetch.mjs
+          for i in 1 2 3; do node fetch.mjs > log.txt 2>&1 && exit 0; sleep 60; done; exit 1
       - if: always()
-        run: node graph.mjs >> log.txt 2>&1
+        run: for i in 1 2 3; do node graph.mjs >> log.txt 2>&1 && exit 0; sleep 60; done; exit 1
       - if: always()
         run: node news.mjs >> log.txt 2>&1
       - if: always()
