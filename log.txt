@@ -32,5 +32,5 @@ The Namakkal Zone Egg Producers Association (NEPA) publishes the official daily 
 Graph days: 28 Centres: 34
 News en 8
 News ta 12
-News facts_en 0
+News facts_en 3
 News facts_ta 2
