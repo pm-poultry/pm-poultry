@@ -1,5 +1,16 @@
-NECC row: undefined
-necc rate not found
+NECC row: [
+  'Namakkal', '540', '540',
+  '540',      '550', '555',
+  '555',      '555', '535',
+  '535',      '535', '535',
+  '545',      '550', '560',
+  '570',      '575', '585',
+  '595',      '605', '615',
+  '625',      '630', '630',
+  '630',      '600', '600',
+  '600',      '600', '600',
+  '600',      '-',   '576.33'
+]
 NEPA page: OFFICIAL DAILY RATE BULLETIN — FOR NEPA MEMBERS
 NAMAKKAL ZONE EGG PRODUCERS ASSOCIATION
 NEPA  ·  NAMAKKAL, TAMIL NADU
@@ -18,15 +29,7 @@ About the Namakkal Egg Rate
 The Namakkal Zone Egg Producers Association (NEPA) publishes the official daily egg rate for the Namakkal region of Tamil Nadu, one of India's largest egg production hubs. This rate is used as a reference by farmers, traders, and wholesalers across the region and is updated every day. Bookmark this page to check today's egg rate at a glance.
 
 © NEPA — NAMAKKAL ZONE EGG PRODUCERS ASSOCIATION
-file:///home/runner/work/pm-poultry/pm-poultry/graph.mjs:7
-  if(!head)throw new Error("NECC table not found");
-                 ^
-
-Error: NECC table not found
-    at parse (file:///home/runner/work/pm-poultry/pm-poultry/graph.mjs:7:18)
-    at file:///home/runner/work/pm-poultry/pm-poultry/graph.mjs:28:13
-
-Node.js v22.24.0
+Graph days: 30 Centres: 34
 News en 10
 News ta 12
 News facts_en 3
