@@ -33,4 +33,4 @@ Graph days: 31 Centres: 34
 News en 9
 News ta 12
 News facts_en 3
-News facts_ta 3
+News facts_ta 0
