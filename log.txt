@@ -1,13 +1,13 @@
 NECC row: [
-  'Namakkal', '-', '570', '-',
-  '-',        '-', '-',   '-',
-  '-',        '-', '-',   '-',
-  '-',        '-', '-',   '-',
-  '-',        '-', '-',   '-',
-  '-',        '-', '-',   '-',
-  '-',        '-', '-',   '-',
-  '-',        '-', '-',   '-',
-  '570.00'
+  'Namakkal', '600', '570', '-',
+  '-',        '-',   '-',   '-',
+  '-',        '-',   '-',   '-',
+  '-',        '-',   '-',   '-',
+  '-',        '-',   '-',   '-',
+  '-',        '-',   '-',   '-',
+  '-',        '-',   '-',   '-',
+  '-',        '-',   '-',   '-',
+  '585.00'
 ]
 NEPA page: OFFICIAL DAILY RATE BULLETIN — FOR NEPA MEMBERS
 NAMAKKAL ZONE EGG PRODUCERS ASSOCIATION
@@ -27,7 +27,7 @@ About the Namakkal Egg Rate
 The Namakkal Zone Egg Producers Association (NEPA) publishes the official daily egg rate for the Namakkal region of Tamil Nadu, one of India's largest egg production hubs. This rate is used as a reference by farmers, traders, and wholesalers across the region and is updated every day. Bookmark this page to check today's egg rate at a glance.
 
 © NEPA — NAMAKKAL ZONE EGG PRODUCERS ASSOCIATION
-Graph days: 32 Centres: 34
+Graph days: 33 Centres: 34
 News en 8
 News ta 12
 News facts_en 2
